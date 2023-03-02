@@ -5,4 +5,4 @@ Welcome to the FortiOS-Scripts wiki!
 *  [fsos-interface-gen](https://github.com/samuelheinrich/FortiOS-Scripts/wiki/fsos-interface-gen)
 *  [fsos-internet-object](https://github.com/samuelheinrich/FortiOS-Scripts/wiki/fsos-internet-object)
 *  fsos-obj-renamer
-*  fsos-service-obj-gen
+*  [fsos-service-obj-gen](https://github.com/samuelheinrich/FortiOS-Scripts/wiki/fsos-service-obj-gen)
